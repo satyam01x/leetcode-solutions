@@ -54,6 +54,7 @@
 | [1346-check-if-n-and-its-double-exist](https://github.com/satyam01x/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1572-matrix-diagonal-sum](https://github.com/satyam01x/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1732-find-the-highest-altitude](https://github.com/satyam01x/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/satyam01x/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/satyam01x/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/satyam01x/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3875-construct-uniform-parity-array-i](https://github.com/satyam01x/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -106,6 +107,7 @@
 | [1089-duplicate-zeros](https://github.com/satyam01x/leetcode-solutions/tree/master/1089-duplicate-zeros) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/satyam01x/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1768-merge-strings-alternately](https://github.com/satyam01x/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/satyam01x/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
 | ------- |
@@ -134,6 +136,7 @@
 | [1108-defanging-an-ip-address](https://github.com/satyam01x/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/satyam01x/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/satyam01x/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/satyam01x/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3110-score-of-a-string](https://github.com/satyam01x/leetcode-solutions/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/satyam01x/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Trie
