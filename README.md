@@ -57,6 +57,7 @@
 | [1929-concatenation-of-array](https://github.com/satyam01x/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/satyam01x/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/satyam01x/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2206-divide-array-into-equal-pairs](https://github.com/satyam01x/leetcode-solutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/satyam01x/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3875-construct-uniform-parity-array-i](https://github.com/satyam01x/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
@@ -81,6 +82,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/satyam01x/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/satyam01x/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/satyam01x/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2206-divide-array-into-equal-pairs](https://github.com/satyam01x/leetcode-solutions/tree/master/2206-divide-array-into-equal-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -180,6 +182,7 @@
 | [0229-majority-element-ii](https://github.com/satyam01x/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/satyam01x/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/satyam01x/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [2206-divide-array-into-equal-pairs](https://github.com/satyam01x/leetcode-solutions/tree/master/2206-divide-array-into-equal-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -228,6 +231,7 @@
 | ------- |
 | [0136-single-number](https://github.com/satyam01x/leetcode-solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/satyam01x/leetcode-solutions/tree/master/0268-missing-number) |
+| [2206-divide-array-into-equal-pairs](https://github.com/satyam01x/leetcode-solutions/tree/master/2206-divide-array-into-equal-pairs) |
 ## Greedy
 |  |
 | ------- |
